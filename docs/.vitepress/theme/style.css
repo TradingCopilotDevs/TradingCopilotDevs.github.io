@@ -1,0 +1,148 @@
+:root {
+  --tc-navy: #061b49;
+  --tc-navy-soft: #0a2a5c;
+  --tc-green: #00b84f;
+  --tc-green-dark: #009844;
+  --tc-green-soft: #e8f8ef;
+  --tc-cyan: #13b8e8;
+  --tc-cyan-soft: #eef7fb;
+
+  --vp-c-brand-1: var(--tc-green);
+  --vp-c-brand-2: var(--tc-green-dark);
+  --vp-c-brand-3: #15cf63;
+  --vp-c-brand-soft: var(--tc-green-soft);
+
+  --vp-c-indigo-1: var(--tc-green);
+  --vp-c-indigo-2: var(--tc-green-dark);
+  --vp-c-indigo-3: #15cf63;
+  --vp-c-indigo-soft: var(--tc-green-soft);
+
+  --vp-c-text-1: var(--tc-navy);
+  --vp-c-text-2: #314564;
+  --vp-c-text-3: #63708a;
+  --vp-c-divider: #d9e5ef;
+  --vp-c-gutter: #e7eef5;
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, var(--tc-navy) 0%, var(--tc-navy) 42%, var(--tc-green) 58%, var(--tc-green) 100%);
+  --vp-home-hero-image-background-image: radial-gradient(circle, rgba(0, 184, 79, 0.18) 0%, rgba(19, 184, 232, 0.10) 38%, transparent 68%);
+  --vp-home-hero-image-filter: blur(36px);
+}
+
+.dark {
+  --vp-c-brand-1: #22d66d;
+  --vp-c-brand-2: #00b84f;
+  --vp-c-brand-3: #009844;
+  --vp-c-brand-soft: rgba(0, 184, 79, 0.18);
+
+  --vp-c-indigo-1: #22d66d;
+  --vp-c-indigo-2: #00b84f;
+  --vp-c-indigo-3: #009844;
+  --vp-c-indigo-soft: rgba(0, 184, 79, 0.18);
+
+  --vp-c-bg: #071426;
+  --vp-c-bg-alt: #0b1d35;
+  --vp-c-bg-soft: #102640;
+  --vp-c-border: #203d5d;
+  --vp-c-divider: #203d5d;
+  --vp-c-text-1: #f4f8fb;
+  --vp-c-text-2: #c8d5e1;
+  --vp-c-text-3: #93a8ba;
+
+  --vp-home-hero-name-background: linear-gradient(120deg, #f4f8fb 0%, #f4f8fb 35%, #22d66d 62%, #13b8e8 100%);
+}
+
+.VPButton.brand {
+  border-color: var(--tc-green);
+  background-color: var(--tc-green);
+}
+
+.VPButton.brand:hover {
+  border-color: var(--tc-green-dark);
+  background-color: var(--tc-green-dark);
+}
+
+.VPNavBarTitle .logo {
+  width: 32px;
+  height: 32px;
+}
+
+.VPHero .image-container {
+  width: min(620px, 92vw);
+  height: min(300px, 44vw);
+}
+
+.VPHero .image-src {
+  max-width: min(620px, 92vw);
+  max-height: 300px;
+}
+
+.VPHomeFeatures .VPFeature {
+  border-color: #d9e5ef;
+}
+
+.VPHomeFeatures .VPFeature:hover {
+  border-color: rgba(0, 184, 79, 0.38);
+}
+
+.vp-doc a,
+.VPNavBarMenuLink.active,
+.VPNavBarMenuLink:hover,
+.VPSidebarItem.is-active > .item .link > .text {
+  color: var(--vp-c-brand-1);
+}
+
+.vp-doc h2 {
+  border-top-color: #d9e5ef;
+}
+
+.vp-doc .mermaid {
+  color: var(--tc-navy);
+}
+
+.vp-doc .mermaid svg {
+  max-width: 100%;
+}
+
+.vp-doc .mermaid text {
+  fill: var(--tc-navy) !important;
+}
+
+.vp-doc .mermaid .node rect,
+.vp-doc .mermaid .node circle,
+.vp-doc .mermaid .node ellipse,
+.vp-doc .mermaid .node polygon,
+.vp-doc .mermaid .node path {
+  stroke: var(--tc-green) !important;
+}
+
+.vp-doc .mermaid .edgePath .path,
+.vp-doc .mermaid .flowchart-link,
+.vp-doc .mermaid .transition {
+  stroke: var(--tc-navy-soft) !important;
+}
+
+.vp-doc .mermaid marker path {
+  fill: var(--tc-navy-soft) !important;
+  stroke: var(--tc-navy-soft) !important;
+}
+
+.vp-doc .mermaid .cluster rect {
+  fill: var(--tc-cyan-soft) !important;
+  stroke: var(--tc-cyan) !important;
+}
+
+.vp-doc .mermaid .actor {
+  fill: var(--tc-green-soft) !important;
+  stroke: var(--tc-green) !important;
+}
+
+.vp-doc .mermaid .messageLine0,
+.vp-doc .mermaid .messageLine1 {
+  stroke: var(--tc-navy-soft) !important;
+}
+
+.vp-doc .mermaid .note {
+  fill: var(--tc-cyan-soft) !important;
+  stroke: var(--tc-cyan) !important;
+}
